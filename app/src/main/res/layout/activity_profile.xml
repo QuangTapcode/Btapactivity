@@ -32,7 +32,7 @@
         android:layout_below="@id/imageView"
         android:layout_centerHorizontal="true"
         android:layout_marginTop="12dp"
-        android:text="Phan Gia Hải"
+        android:text="Đoàn Công Quang"
         android:textSize="26sp"
         android:textStyle="bold"
         android:textColor="#008080" />
@@ -52,7 +52,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="Email: haip59621@email.com"
+            android:text="Email: quang10a1dt@email.com"
             android:textColor="#000000"
             android:textSize="20sp" />
 
@@ -60,7 +60,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="Zalo: 0931815800"
+            android:text="Zalo: 0905690426"
             android:textColor="#000000"
             android:textSize="20sp" />
 
@@ -68,7 +68,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="Height: 1.77m"
+            android:text="Height: 1.73m"
             android:textColor="#000000"
             android:textSize="20sp" />
 
@@ -76,7 +76,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="Weight: 78kg"
+            android:text="Weight: 60kg"
             android:textColor="#000000"
             android:textSize="20sp" />
     </LinearLayout>
